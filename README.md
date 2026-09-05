@@ -35,7 +35,7 @@
 pip install git+https://github.com/liufei379/markitdown.git#subdirectory=packages/markitdown-mcp
 
 # 添加到 Claude Code CLI
-claude mcp add markitdown -- python -m markitdown_mcp
+claude mcp add --scope user markitdown -- python -m markitdown_mcp
 
 # 验证安装
 claude mcp list
